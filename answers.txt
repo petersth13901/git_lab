@@ -1,0 +1,13 @@
+1.  	git add stages the file to be committed
+  	this is to allow you to only stage files that you wish to commit
+
+2.	git commit moves the files that were staged to your local repository in preparation
+	of pushing the files to the remote repository.  This is to protect the remote 
+	repository from receiving files that are not yet ready to be published
+
+3.	git clone pulls all the files down from the repository as if it were just a project
+	git pull only pulls the files that are new to your local repository so that 
+	you can update your files with new code without changing the code you are working on
+
+4.	Using the "get diff head" command shows you the differences between the that which was committed
+	and that which was pulled.
